@@ -5609,6 +5609,7 @@ tile.machine_satlinker.name=Менеджер ID спутников
 tile.machine_sawmill.name=Лесопилка на генераторе Стирлинга
 tile.machine_sawmill.desc=Требует внешний источник тепла.$Скорость теплопередачи: T*0.1 TU/t$Мин. потребление: 100 TU/t, Макс. потребление intake: 300 TU/t
 tile.machine_selenium.name=Радиальный двигатель
+tile.machine_separator.name=Сепаратор
 tile.machine_shredder.name=Измельчитель
 tile.machine_silex.name=Камера лазерного разделения изотопов (SILEX)
 tile.machine_siren.name=Сирена

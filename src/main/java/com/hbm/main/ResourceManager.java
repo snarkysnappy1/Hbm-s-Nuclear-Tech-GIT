@@ -178,6 +178,9 @@ public class ResourceManager {
 	//Mixer
 	public static final IModelCustom mixer = new HFRWavefrontObject(new ResourceLocation(RefStrings.MODID, "models/machines/mixer.obj")).asVBO();
 
+	//Separator
+	public static final IModelCustom separator = new HFRWavefrontObject(new ResourceLocation(RefStrings.MODID, "models/separator.obj")).asVBO();
+
 	//Arc Welder
 	public static final IModelCustom arc_welder = new HFRWavefrontObject(new ResourceLocation(RefStrings.MODID, "models/machines/arc_welder.obj")).noSmooth().asVBO();
 
@@ -692,6 +695,9 @@ public class ResourceManager {
 
 	//Mixer
 	public static final ResourceLocation mixer_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/mixer.png");
+
+	//Separator
+	public static final ResourceLocation separator_tex = new ResourceLocation(RefStrings.MODID, "textures/models/separator.png");
 
 	//Welder
 	public static final ResourceLocation arc_welder_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/arc_welder.png");

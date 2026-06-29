@@ -1102,6 +1102,7 @@ public class ModBlocks {
 	public static Block machine_arc_furnace;
 	public static Block machine_vacuum_circuit;
 
+	public static Block machine_separator;
 	public static Block machine_chemical_plant;
 	public static Block machine_chemical_factory;
 	public static Block machine_purex;
@@ -2487,6 +2488,7 @@ public class ModBlocks {
 		machine_soldering_station = new MachineSolderingStation(Material.iron).setBlockName("machine_soldering_station").setHardness(5.0F).setResistance(30.0F).setCreativeTab(MainRegistry.machineTab).setBlockTextureName(RefStrings.MODID + ":block_steel");
 
 		machine_vacuum_circuit = new MachineVacuumCircuit(Material.iron).setBlockName("machine_vacuum_circuit").setHardness(5.0F).setResistance(30.0F).setCreativeTab(MainRegistry.machineTab).setBlockTextureName(RefStrings.MODID + ":block_steel");
+		machine_separator = new MachineSeparator(Material.iron).setBlockName("machine_separator").setHardness(5.0F).setResistance(30.0F).setCreativeTab(MainRegistry.machineTab).setBlockTextureName(RefStrings.MODID + ":block_steel");
 		machine_chemical_plant = new MachineChemicalPlant(Material.iron).setBlockName("machine_chemical_plant").setHardness(5.0F).setResistance(30.0F).setCreativeTab(MainRegistry.machineTab).setBlockTextureName(RefStrings.MODID + ":block_steel");
 		machine_chemical_factory = new MachineChemicalFactory(Material.iron).setBlockName("machine_chemical_factory").setHardness(5.0F).setResistance(30.0F).setCreativeTab(MainRegistry.machineTab).setBlockTextureName(RefStrings.MODID + ":block_steel");
 		machine_purex = new MachinePUREX(Material.iron).setBlockName("machine_purex").setHardness(5.0F).setResistance(30.0F).setCreativeTab(MainRegistry.machineTab).setBlockTextureName(RefStrings.MODID + ":block_steel");
@@ -3716,6 +3718,7 @@ public class ModBlocks {
 		register(machine_assembly_machine);
 		register(machine_assembly_factory);
 		register(machine_precass);
+		register(machine_separator);
 		register(machine_chemical_plant);
 		register(machine_chemical_factory);
 		register(machine_purex);
